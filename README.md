@@ -412,7 +412,7 @@ Interrupted-fill protection provides a controlled recovery method for partially 
 
 ### PLC Tags
 
-![PLC Tags](Screenshots/plc-tags.png)
+![PLC Tags](Screenshots/plc-tag.png)
 
 ### Start and Automatic Control
 
